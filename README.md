@@ -1,0 +1,17 @@
+# Medical Reference Question Answering with RAG
+
+This project prototypes retrieval-augmented generation (RAG) for answering questions grounded in medical-reference material. The notebook explores document-based retrieval and language-model responses for questions about symptoms, diagnoses, and treatments.
+
+## Project contents
+
+- `Full_Code_NLP_RAG_Project_Notebook.html` - rendered notebook with the workflow, code, and saved outputs.
+
+The medical reference PDF is intentionally omitted from this repository. To reproduce the document-ingestion workflow, obtain the source material directly from its publisher and follow its licensing and access terms.
+
+## Viewing the notebook
+
+Open the HTML file in a browser to read the executed notebook. The original `.ipynb` file is not included, so the HTML is a report rather than a directly rerunnable notebook. Re-execution also requires the notebook's Python and model dependencies, access to a compatible language model, and a locally available reference document.
+
+## Important limitations
+
+This is an educational prototype, not a medical device or clinical decision-support system. Generated responses can be incomplete or incorrect and must not be used to diagnose, treat, or make decisions about patient care. Consult qualified medical professionals and authoritative sources.
