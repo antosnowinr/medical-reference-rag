@@ -5,12 +5,13 @@ This project prototypes retrieval-augmented generation (RAG) for answering quest
 ## Project contents
 
 - `Full_Code_NLP_RAG_Project_Notebook.html` - rendered notebook with the workflow, code, and saved outputs.
+- `Full_Code_NLP_RAG_Project_Notebook_.ipynb` - interactive notebook with editable code and saved outputs.
 
 The medical reference PDF is intentionally omitted from this repository. To reproduce the document-ingestion workflow, obtain the source material directly from its publisher and follow its licensing and access terms.
 
-## Viewing the notebook
+## Running the notebook
 
-Open the HTML file in a browser to read the executed notebook. The original `.ipynb` file is not included, so the HTML is a report rather than a directly rerunnable notebook. Re-execution also requires the notebook's Python and model dependencies, access to a compatible language model, and a locally available reference document.
+Open the `.ipynb` file in Jupyter to inspect or run the code. The HTML file is a static reference for the executed notebook. Re-execution requires the notebook's Python and model dependencies, access to a compatible language model, and a locally available reference document.
 
 ## Important limitations
 
